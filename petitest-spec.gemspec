@@ -8,7 +8,7 @@ Gem::Specification.new do |spec|
   spec.authors = ["Ryo Nakamura"]
   spec.email = ["r7kamura@gmail.com"]
   spec.summary = "BDD style DSL for Petitest."
-  spec.homepage = "https://github.com/petitest/petitest-spec"
+  spec.homepage = "https://github.com/r7kamura/petitest-spec"
   spec.license = "MIT"
 
   spec.files = `git ls-files -z`.split("\x0").reject do |f|

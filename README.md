@@ -1,9 +1,9 @@
 # Petitest::Spec
 
 [![Gem Version](https://badge.fury.io/rb/petitest-spec.svg)](https://rubygems.org/gems/petitest-spec)
-[![Documentation](http://img.shields.io/badge/docs-rdoc.info-blue.svg)](http://www.rubydoc.info/github/petitest/petitest-spec)
+[![Documentation](http://img.shields.io/badge/docs-rdoc.info-blue.svg)](https://rubygems.org/gems/petitest-spec)
 
-BDD style DSL for [Petitest](https://github.com/petitest/petitest).
+BDD style DSL for [Petitest](https://github.com/r7kamura/petitest).
 
 ## Installation
 
